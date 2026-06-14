@@ -1,8 +1,21 @@
+<div align="center">
+
 # Clous
 
-**Public data intelligence for AI agents.** Clous resolves entities across public
-records and the open web, detects what changed as structured events, and delivers
-it through a clean, agent-native API — monitored in real time, grounded with citations.
+**Public data intelligence for AI agents.**
+
+Clous resolves entities across public records and the open web, detects what changed as structured events, and delivers it through a clean, agent-native API — monitored in real time, grounded with citations.
+
+[![Docs](https://img.shields.io/badge/docs-clous.ai-blue)](https://docs.clous.ai)
+[![Built for AI agents](https://img.shields.io/badge/built%20for-AI%20agents-6e56cf)](https://clous.ai)
+[![PyPI](https://img.shields.io/pypi/v/clous?color=3775A9&label=pip%20install%20clous)](https://pypi.org/project/clous/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black)](https://github.com/ClousAI)
+
+[clous.ai](https://clous.ai) · [docs.clous.ai](https://docs.clous.ai) · [`llms.txt`](https://docs.clous.ai/llms.txt)
+
+</div>
+
+---
 
 ### What Clous does
 - **Entity resolution** — every record resolved to a canonical entity, across sources.
